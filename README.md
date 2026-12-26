@@ -5,9 +5,9 @@ This readme provides a list of launch arguments that can be used with Fortnite i
 ## How to Use Launch Arguments
 
 1. Open Epic Games Launcher.
-2. Click your Profile on the top right corner.
-3. Click settings
-4. Scroll down to Fortnite
+2. Right Click Fortnite.
+3. Click Manage.
+4. Scroll down.
 5. In the "Additional Command Line Arguments" section, enter the desired launch arguments.
 
 ## Available Launch Arguments
@@ -38,11 +38,5 @@ Below is a list of commonly used launch arguments for Fortnite:
 |   `-IslandOverride=playlist_fmclubisland`   | Sets the selected playlist to Festival Jam Stage  |
 | `-IslandOverride=playlist_pilgrimquickplay` | Sets the selected playlist to Festival Main Stage |
 |      `-IslandOverride=0000-0000-0000`       |     Sets the selected playlist an island code     |
-
-## Contributing
-
-If you have any additional launch arguments that you would like to share, feel free to contribute to this readme by submitting a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+**I SUGGEST THESE: (CAPS THE FPS AT 240 AND MAKES FORTNITE RUN REALLY FAST AND PUTS MY MAP ON EVERYTIME YOU LOAD FORTNITE)
+```-USEALLAVAILABLECORES -NOSPLASH -LOG -FeatureLevelES31  -NOSTEAM -NOFORCEFEEDBACK -FORCEPVRTC -NOWRITE -tune zerolatency -profile main -hide_banner -movflags faststart -NoLoadingScreen -loglevel FATAL -noverifygc -NoGrass -nolandscape -noshadows -nomipmaps -norender -novsync -nohdr -notracks -NoParticles -high -novid -d3d11 -DX11 -fullscreen -NOVERBOSELOGGING -noforcemparmlightmaps -NoGlobalIllumination -LIMITCLIENTTICKS=260 -nomansky -FPSLimit=260 -MaxFPS=260 -FPS=260 -IslandOverride=8794-1115-8302```
